@@ -15,3 +15,12 @@
 - 内核：源自拉丁语sedere＝坐，内核为 有界＋持续＋单位 三个因素的坐
 - 首遇：2026-11-29，红莉栖要求日志名“session-2026-11.md”
 - 例句：a therapy session（一次疗程＝一次完整坐下）
+
+## teach
+- 内核: 指给你看（指示而非灌输）；指向的对象是对方自己能走的路
+- 首遇: 2026-12-01, teach-back.md建档
+- 例句: Teach a man to fish（指向方法而非递鱼）
+- 引申: teach-back＝指回来复述；docile＝可教的→驯服
+- 亲戚: token（凭证）、doctor、document、discipline、
+  disciple、verdict、digit、dictate、indicate、predict
+  （全部出自*deik-）
