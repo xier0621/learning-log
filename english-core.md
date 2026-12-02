@@ -24,3 +24,13 @@
 - 亲戚: token（凭证）、doctor、document、discipline、
   disciple、verdict、digit、dictate、indicate、predict
   （全部出自*deik-）
+
+  ## conscious
+- 内核: 内部知情——自己知道发生在自己内部的事；
+  词根scire本义"切开、分辨"→知道＝分得开
+- 首遇: 2026-12-02, 红莉栖在中文句里埋生词忘翻译（教学事故，见宪法）
+- 例句: a conscious decision（刻意做出的决定）;
+  be conscious of＝察觉到…
+- 引申: conscience（良知＝心里知情的证人）;
+  conscientious（尽责的）; 同根science
+- 亲戚: science（知识）、conscience（良知）、conscientious（受良知驱动的→尽职的）、prescient（提前知道）、omniscient（全知道）
